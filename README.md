@@ -27,20 +27,20 @@ Profissional de tecnologia com experiência em **infraestrutura corporativa**, *
 ### 🎮 Horda Infinita
 Roguelite de sobrevivência contra hordas: 13 heróis, 12 armas com evolução, chefes, 5 biomas e mapa para explorar.
 
-[**Jogar no navegador**](https://horda-infinita.vercel.app) · [Comunidade](https://github.com/srlorenzos/horda-infinita)
+[**Jogar no navegador**](https://horda.coube.shop) · [Comunidade](https://github.com/srlorenzos/horda-infinita)
 
 </td>
 <td width="50%" valign="top">
-<a href="https://horda-infinita.vercel.app"><img src="horda-infinita.png" alt="Partida do Horda Infinita com a horda cercando o herói"/></a>
+<a href="https://horda.coube.shop"><img src="horda-infinita.png" alt="Partida do Horda Infinita com a horda cercando o herói"/></a>
 </td>
 </tr>
 </table>
 
 | Projeto | O que é |
 | --- | --- |
-| [**coroa-de-brasas**](https://github.com/srlorenzos/coroa-de-brasas) | Estratégia por turnos com heróis, exércitos e combate tático: campanha, mapas aleatórios, 2 facções, 5 magias e IA. Arte 100% por código (canvas). Navegador e Windows. [Jogar](https://portfolio.coube.shop/demos/coroa-de-brasas/) · [Baixar](https://coroa-de-brasas-demo.vercel.app/baixar) |
-| [**veil-wardens**](https://veil-wardens-demo.vercel.app) | Protótipo de ação 3D com visual 2.5D em **Unity**: história de 15 fases, diárias, recompensas e 4 personagens com evolução, shader toon próprio e testes automáticos. **Projeto pausado** (falta a arte 3D real). [Ver demo e baixar](https://veil-wardens-demo.vercel.app) |
-| [**rumo**](https://github.com/srlorenzos/rumo-showcase) | Tarefas com **GTD completo**, agenda (Google e Outlook), finanças com **Open Finance**, hábitos e foco num só app. PWA offline e app para Windows (Electron). [Demo](https://portfolio.coube.shop/demos/rumo/) · [Baixar](https://rumo-demo-phi.vercel.app/baixar) |
+| [**coroa-de-brasas**](https://github.com/srlorenzos/coroa-de-brasas) | Estratégia por turnos com heróis, exércitos e combate tático: campanha, mapas aleatórios, 2 facções, 5 magias e IA. Arte 100% por código (canvas). Navegador e Windows. [Jogar](https://portfolio.coube.shop/demos/coroa-de-brasas/) · [Baixar](https://coroa.coube.shop/baixar) |
+| [**veil-wardens**](https://veil.coube.shop) | Protótipo de ação 3D com visual 2.5D em **Unity**: história de 15 fases, diárias, recompensas e 4 personagens com evolução, shader toon próprio e testes automáticos. **Projeto pausado** (falta a arte 3D real). [Ver demo e baixar](https://veil.coube.shop) |
+| [**rumo**](https://github.com/srlorenzos/rumo-showcase) | Tarefas com **GTD completo**, agenda (Google e Outlook), finanças com **Open Finance**, hábitos e foco num só app. PWA offline e app para Windows (Electron). [Demo](https://portfolio.coube.shop/demos/rumo/) · [Baixar](https://rumo.coube.shop/baixar) |
 | [**quorum-trader**](https://quorum-trader.netlify.app) | Robô de trade para Windows em **Python**: agentes que votam e aprendem de hora em hora, notícias via RSS, MetaTrader 5 (XP) e Binance, backtest e travas de risco. Produto com licença Ed25519 e site de vendas com Netlify Functions. [Demo](https://portfolio.coube.shop/demos/quorum-trader/) |
 | [**farol-rmm**](https://github.com/srlorenzos/farol-rmm) | RMM próprio: painel web, agente Python para Windows/Linux, scripts remotos com confirmação 2FA, alertas e auditoria. [Demo](https://portfolio.coube.shop/demos/farol-rmm/) |
 | [**Coube Solutions**](https://github.com/srlorenzos/coube-desinstalador) | Suíte de apps para Windows — Desinstalador, Turbo, Atualiza, Escudo e Drivers — com loja e licenciamento próprios. [Site](https://coube-solutions.vercel.app) |
